@@ -33,9 +33,9 @@ This is a known issue internal to Rollup. The warning is incorrect. There's a lo
 
 ### Vitest as a standalone
 
-The advantage of Vitest over Jest is its native support for ESM and Typescript. It was impressively easy to adopt for my initial unit tests focused on pure functions, mostly in the `src\lib` folder.
+The advantage of Vitest over Jest is its native support for ESM and Typescript. It was very easy to setup Vitest for my initial unit tests focused on pure functions, mostly in the `src\lib` folder.
 
-Vitest uses the Jest API so it is remarkable easy to translate Jest tests into Vitest tests.
+Vitest uses the Jest API so it is also very easy to translate Jest tests into Vitest tests.
 
 While Vitest is designed to be used with Vite and utilize the `vite.config.ts` file, Vite is not a necessary dependency. Instead, a `vitest.config.ts` file can be used to manage test configuration.
 
@@ -59,4 +59,4 @@ export default defineConfig({
 });
 ```
 
-The `globals: true` property imports test functions globally so they don't have to be declared in each test.
+The `globals: true` property sets Jest API test functions globally so they don't have to be declared in each test.
