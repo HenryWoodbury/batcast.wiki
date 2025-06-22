@@ -33,7 +33,7 @@ This is a known issue internal to Rollup. The warning is incorrect. There's a lo
 
 ### Vitest as a Standalone
 
-The advantage of Vitest over Jest is its native support for ESM and Typescript. It was very easy to setup Vitest for my initial unit tests focused on pure functions, mostly in the `src\lib` folder.
+The advantage of Vitest over Jest is its native support for ESM and Typescript. It was very easy to set up Vitest for my initial unit tests focused on pure functions, mostly in the `src\lib` folder.
 
 Vitest uses the Jest API so it is also very easy to translate Jest tests into Vitest tests.
 
