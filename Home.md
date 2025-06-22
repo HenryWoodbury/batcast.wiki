@@ -19,7 +19,7 @@ There is a very informative discussion of this issue here: [Support multiple inp
 
 One alternative to the custom shell scripting described in that thread is to use Rollup directly without recourse to Vite's dev server.
 
-Rollup utilizes standard ES module imports and exports to optimize library bundling. Ironically its value in the case of bundling an extension is that it supports using an array of individual input and output entry points, each set to `inlineDynamicImports: true`.
+Rollup utilizes standard ES module imports and exports to optimize library bundling. Ironically its value in the case of bundling an extension is not its ESM support, but its support for inline bundling for an array of individual input and output entry points (each set to `inlineDynamicImports: true`).
 
 The actual implementation utilizes several plugins, including the [@rollup-extras/plugin-copy](https://www.npmjs.com/package/@rollup-extras/plugin-copy) for copying over html, css, and binary files.
 
