@@ -31,7 +31,7 @@ On `npm run build` Rollup throws a warning:
 
 This is a known issue internal to Rollup. The warning is incorrect. There's a long discussion here: [allowImportingTsExtensions warning](https://github.com/rollup/plugins/discussions/1536).
 
-### Vitest as a standalone
+### Vitest as a Standalone
 
 The advantage of Vitest over Jest is its native support for ESM and Typescript. It was very easy to setup Vitest for my initial unit tests focused on pure functions, mostly in the `src\lib` folder.
 
